@@ -1,0 +1,767 @@
+{
+  "results": [
+    {
+      "id": "msr:232202",
+      "name": "生命流",
+      "status": "cached",
+      "bytes": 7841325
+    },
+    {
+      "id": "msr:125010",
+      "name": "泛用型自动化解决方案0.3.2.9f2",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 7855725,
+      "out_bytes": 7855725
+    },
+    {
+      "id": "ingame:dia_path",
+      "name": "灿烂之路",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2304044,
+      "out_bytes": 2304044
+    },
+    {
+      "id": "ingame:avg_warm",
+      "name": "温暖",
+      "status": "cached",
+      "bytes": 2798489
+    },
+    {
+      "id": "msr:232201",
+      "name": "旅途前方",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 8092845,
+      "out_bytes": 8092845
+    },
+    {
+      "id": "msr:306843",
+      "name": "Rewinding Breeze",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 6988322,
+      "out_bytes": 6988322
+    },
+    {
+      "id": "msr:125015",
+      "name": "江湾小酌",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 5521005,
+      "out_bytes": 5521005
+    },
+    {
+      "id": "ingame:dia_farce",
+      "name": "玩乐时光",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 1129578,
+      "out_bytes": 1129578
+    },
+    {
+      "id": "msr:232274",
+      "name": "A Day in Lungmen",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 65035156,
+      "out_bytes": 5893168
+    },
+    {
+      "id": "msr:953920",
+      "name": "Not Your Business",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 4636257,
+      "out_bytes": 4636257
+    },
+    {
+      "id": "ingame:avg_loneliness",
+      "name": "Loneliness",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2250127,
+      "out_bytes": 2250127
+    },
+    {
+      "id": "ingame:avg_ponder",
+      "name": "沉思",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2592853,
+      "out_bytes": 2592853
+    },
+    {
+      "id": "ingame:avg_drift",
+      "name": "漂泊",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2203315,
+      "out_bytes": 2203315
+    },
+    {
+      "id": "msr:232266",
+      "name": "特里蒙的天空",
+      "status": "cached",
+      "bytes": 2405471
+    },
+    {
+      "id": "msr:306827",
+      "name": "海愿",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 40440076,
+      "out_bytes": 3371426
+    },
+    {
+      "id": "msr:779425",
+      "name": "阴谋",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 5711085,
+      "out_bytes": 5711085
+    },
+    {
+      "id": "msr:232298",
+      "name": "风雨欲来",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 8272365,
+      "out_bytes": 8272365
+    },
+    {
+      "id": "ingame:dia_mist",
+      "name": "迷雾",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 640984,
+      "out_bytes": 640984
+    },
+    {
+      "id": "ingame:avg_suspenseful",
+      "name": "疑云重重",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2731198,
+      "out_bytes": 2731198
+    },
+    {
+      "id": "ingame:avg_longmendarkalley",
+      "name": "暗巷",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2496723,
+      "out_bytes": 2496723
+    },
+    {
+      "id": "msr:306859",
+      "name": "人性",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 7626285,
+      "out_bytes": 7626285
+    },
+    {
+      "id": "msr:779426",
+      "name": "往事",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 6677805,
+      "out_bytes": 6677805
+    },
+    {
+      "id": "msr:461148",
+      "name": "Silent Tales",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 23962506,
+      "out_bytes": 1998236
+    },
+    {
+      "id": "ingame:avg_distressed",
+      "name": "心伤",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2737049,
+      "out_bytes": 2737049
+    },
+    {
+      "id": "msr:048711",
+      "name": "乌萨斯的影月",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 57602268,
+      "out_bytes": 4801637
+    },
+    {
+      "id": "msr:697653",
+      "name": "临阵",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 5075565,
+      "out_bytes": 5075565
+    },
+    {
+      "id": "msr:953921",
+      "name": "逃亡part2",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 7286445,
+      "out_bytes": 7286445
+    },
+    {
+      "id": "ingame:avg_tense",
+      "name": "紧张局势",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2450747,
+      "out_bytes": 2450747
+    },
+    {
+      "id": "ingame:avg_nervous",
+      "name": "不安的气氛",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 1536670,
+      "out_bytes": 1536670
+    },
+    {
+      "id": "msr:048744",
+      "name": "短兵相接",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 7681005,
+      "out_bytes": 7681005
+    },
+    {
+      "id": "msr:048743",
+      "name": "执棋者之骨",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 7177965,
+      "out_bytes": 7177965
+    },
+    {
+      "id": "ingame:bat_normal02",
+      "name": "行动#02",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 1967586,
+      "out_bytes": 1967586
+    },
+    {
+      "id": "ingame:bat_longmenbat",
+      "name": "龙门作战-凌云",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 2146055,
+      "out_bytes": 2146055
+    },
+    {
+      "id": "msr:697630",
+      "name": "为了荣耀、名声与金钱",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 54310668,
+      "out_bytes": 4527478
+    },
+    {
+      "id": "msr:880378",
+      "name": "Operation Blade",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9533964,
+      "out_bytes": 9533964
+    },
+    {
+      "id": "msr:048747",
+      "name": "Operation Pyrite",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 10516244,
+      "out_bytes": 10516244
+    },
+    {
+      "id": "msr:880337",
+      "name": "Control's Wishes",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 55492088,
+      "out_bytes": 4625949
+    },
+    {
+      "id": "msr:461158",
+      "name": "The Coming of the Future",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 57904444,
+      "out_bytes": 4801637
+    },
+    {
+      "id": "msr:953979",
+      "name": "Fire's Embrace",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 40484302,
+      "out_bytes": 5509817
+    },
+    {
+      "id": "msr:125016",
+      "name": "37℃",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 5401122,
+      "out_bytes": 5401122
+    },
+    {
+      "id": "msr:779480",
+      "name": "Storyteller",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 33790668,
+      "out_bytes": 2817307
+    },
+    {
+      "id": "msr:306854",
+      "name": "尽归霜雪",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 7651245,
+      "out_bytes": 7651245
+    },
+    {
+      "id": "ingame:dia_calamity",
+      "name": "灾难",
+      "status": "copied_mp3",
+      "source": "prts_mp3",
+      "raw_bytes": 1120801,
+      "out_bytes": 1120801
+    },
+    {
+      "id": "msr:048797",
+      "name": "Founding Stone",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 29533998,
+      "out_bytes": 2462494
+    },
+    {
+      "id": "msr:779439",
+      "name": "Immutable",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 3996901,
+      "out_bytes": 3996901
+    },
+    {
+      "id": "msr:953984",
+      "name": "Before Summer",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 69329222,
+      "out_bytes": 5779102
+    },
+    {
+      "id": "msr:514584",
+      "name": "Renegade",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9363284,
+      "out_bytes": 9363284
+    },
+    {
+      "id": "msr:880323",
+      "name": "Arsonist",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 69376526,
+      "out_bytes": 5783124
+    },
+    {
+      "id": "msr:125094",
+      "name": "敬属春山",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 54262238,
+      "out_bytes": 4499228
+    },
+    {
+      "id": "msr:048799",
+      "name": "浸春芜",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 64334852,
+      "out_bytes": 5362646
+    },
+    {
+      "id": "msr:779481",
+      "name": "击壤歌",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 60364880,
+      "out_bytes": 5032025
+    },
+    {
+      "id": "msr:880350",
+      "name": "山水烬尽",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 34188146,
+      "out_bytes": 4643876
+    },
+    {
+      "id": "msr:953928",
+      "name": "Daydaydream",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9950887,
+      "out_bytes": 9950887
+    },
+    {
+      "id": "msr:697631",
+      "name": "Downtown Night",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 45792736,
+      "out_bytes": 3817249
+    },
+    {
+      "id": "msr:880361",
+      "name": "切尔诺伯格",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 6337965,
+      "out_bytes": 6337965
+    },
+    {
+      "id": "msr:514579",
+      "name": "切尔诺伯格急行军",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9623085,
+      "out_bytes": 9623085
+    },
+    {
+      "id": "msr:125018",
+      "name": "Requiem",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 10401805,
+      "out_bytes": 10401805
+    },
+    {
+      "id": "msr:125014",
+      "name": "Lullabye",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 10828127,
+      "out_bytes": 10828127
+    },
+    {
+      "id": "msr:048741",
+      "name": "从那高地上远眺",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 7286118,
+      "out_bytes": 7286118
+    },
+    {
+      "id": "msr:306834",
+      "name": "山雪欲来",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 36264746,
+      "out_bytes": 3007391
+    },
+    {
+      "id": "msr:953974",
+      "name": "呼魂",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 43716968,
+      "out_bytes": 3644453
+    },
+    {
+      "id": "msr:697619",
+      "name": "猎食",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 41948738,
+      "out_bytes": 3496997
+    },
+    {
+      "id": "msr:779429",
+      "name": "Silver Lining",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 10803483,
+      "out_bytes": 10803483
+    },
+    {
+      "id": "msr:461144",
+      "name": "Blade Catcher",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 59106394,
+      "out_bytes": 4900702
+    },
+    {
+      "id": "msr:697628",
+      "name": "Mortal Eye",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 63042482,
+      "out_bytes": 5254936
+    },
+    {
+      "id": "msr:779412",
+      "name": "火与灰",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 52652130,
+      "out_bytes": 4389212
+    },
+    {
+      "id": "msr:953965",
+      "name": "Reforge",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 72961842,
+      "out_bytes": 6049234
+    },
+    {
+      "id": "msr:880363",
+      "name": "March On!",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 8396465,
+      "out_bytes": 8396465
+    },
+    {
+      "id": "msr:514562",
+      "name": "Flame Shadow",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 64361796,
+      "out_bytes": 5364956
+    },
+    {
+      "id": "msr:514530",
+      "name": "Echoism",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 63273578,
+      "out_bytes": 5274514
+    },
+    {
+      "id": "msr:306844",
+      "name": "Towards Her Light",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 8423582,
+      "out_bytes": 8423582
+    },
+    {
+      "id": "msr:232276",
+      "name": "Morning Dew",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 53126042,
+      "out_bytes": 4820622
+    },
+    {
+      "id": "msr:880368",
+      "name": "Magic Theorem",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 69840962,
+      "out_bytes": 5821726
+    },
+    {
+      "id": "msr:461190",
+      "name": "Everything's Alright",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9981332,
+      "out_bytes": 9981332
+    },
+    {
+      "id": "msr:697642",
+      "name": "骑士之日",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 39304746,
+      "out_bytes": 3259679
+    },
+    {
+      "id": "msr:953900",
+      "name": "无畏者",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 56076834,
+      "out_bytes": 4649564
+    },
+    {
+      "id": "msr:048738",
+      "name": "Radiant",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 10092621,
+      "out_bytes": 10092621
+    },
+    {
+      "id": "msr:461173",
+      "name": "Ensheath",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 66948790,
+      "out_bytes": 5550996
+    },
+    {
+      "id": "msr:048748",
+      "name": "Stay Gold",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9789694,
+      "out_bytes": 9789694
+    },
+    {
+      "id": "msr:697636",
+      "name": "潜在危机",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 40089644,
+      "out_bytes": 3342047
+    },
+    {
+      "id": "msr:880335",
+      "name": "裁决日",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 51884184,
+      "out_bytes": 4302236
+    },
+    {
+      "id": "msr:125041",
+      "name": "Faith Enlightenment",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 28627284,
+      "out_bytes": 3896525
+    },
+    {
+      "id": "msr:880374",
+      "name": "Speed of Light",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9834448,
+      "out_bytes": 9834448
+    },
+    {
+      "id": "msr:779428",
+      "name": "Eternal Flame",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9400648,
+      "out_bytes": 9400648
+    },
+    {
+      "id": "msr:306818",
+      "name": "Stained",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 65170334,
+      "out_bytes": 5432338
+    },
+    {
+      "id": "msr:880356",
+      "name": "文明之名",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 35583236,
+      "out_bytes": 2967071
+    },
+    {
+      "id": "msr:514563",
+      "name": "狼之主",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 61817260,
+      "out_bytes": 5152988
+    },
+    {
+      "id": "msr:953955",
+      "name": "Anxiety",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 49106252,
+      "out_bytes": 4093719
+    },
+    {
+      "id": "msr:697641",
+      "name": "Thorns In You",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 61020992,
+      "out_bytes": 5086970
+    },
+    {
+      "id": "msr:125090",
+      "name": "Sentenced",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 58871698,
+      "out_bytes": 4881686
+    },
+    {
+      "id": "msr:232242",
+      "name": "Unmask",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 70608552,
+      "out_bytes": 5885648
+    },
+    {
+      "id": "msr:514550",
+      "name": "自海中来",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 38001962,
+      "out_bytes": 3151391
+    },
+    {
+      "id": "msr:953915",
+      "name": "愚人曲",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 8063345,
+      "out_bytes": 8063345
+    },
+    {
+      "id": "msr:880340",
+      "name": "沉溺浅洋",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 26462100,
+      "out_bytes": 2206760
+    },
+    {
+      "id": "msr:461182",
+      "name": "Awaken",
+      "status": "copied_mp3",
+      "source": "msr_mp3",
+      "raw_bytes": 9902543,
+      "out_bytes": 9902543
+    },
+    {
+      "id": "msr:779488",
+      "name": "Vows of the Sea",
+      "status": "transcoded_192k",
+      "source": "msr_wav",
+      "raw_bytes": 62871078,
+      "out_bytes": 5212898
+    }
+  ],
+  "errors": []
+}
